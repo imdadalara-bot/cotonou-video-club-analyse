@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Données brutes (non publiées)
+*.sql
+data/
+
+# Système
+.DS_Store
+Thumbs.db
